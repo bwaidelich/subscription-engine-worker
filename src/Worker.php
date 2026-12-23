@@ -54,7 +54,7 @@ final class Worker
     private array $backoffs = [];
 
     /**
-     * @param SubscriptionEngine<object> $engine
+     * @param SubscriptionEngine<covariant object, covariant object> $engine
      * @param ClockInterface|null $clock For tests
      * @param Waiter|null $sleeper For tests: Used for sleeps that must not be ended by new events
      * @param Randomizer|null $randomizer For tests
